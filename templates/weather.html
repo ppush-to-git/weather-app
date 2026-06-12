@@ -1,0 +1,14 @@
+<html>
+    <body>
+        {%if Weather %}
+        <h1>{{city}} Weather</h1>
+        <p>Current Temperature: {{Weather.current}}</p>
+        <p>Feels Like: {{Weather.feels}}</p>
+        <p>Max Temperature: {{Weather.max}}</p>
+        <p>Min Temperature: {{Weather.min}}</p>
+        <p>Precipitation Chances: {{Weather.precipitation}}</p>
+        {%else%}
+        <p>No Data Found!</p>
+        {%endif%}
+    </body>
+</html>
